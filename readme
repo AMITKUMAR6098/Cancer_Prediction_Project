@@ -1,0 +1,34 @@
+# 🩺 Cancer Prediction System (AI + Python GUI)
+
+## 🚀 Overview
+This project predicts whether a tumor is **Benign (Non-Cancerous)** or **Malignant (Cancerous)** using **Machine Learning (Logistic Regression)** and a **Modern GUI built with CustomTkinter**.
+
+It uses the **Breast Cancer Dataset** from YBI Foundation (public dataset on GitHub).
+
+---
+
+## 🧠 Features
+- Predicts cancer diagnosis (Benign/Malignant)
+- Clean modern GUI using `CustomTkinter`
+- Works offline (after model is trained)
+- Built for beginners learning AI + GUI projects
+
+---
+
+## 🧩 Tech Stack
+- **Python**
+- **Pandas**
+- **Scikit-learn**
+- **CustomTkinter**
+
+---
+
+## ⚙️ How to Run
+1. Clone or download this repository  
+2. Open folder in **VS Code**
+3. Run these commands:
+
+```bash
+pip install -r requirements.txt
+python modern_cancer_prediction.py
+
